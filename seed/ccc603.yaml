@@ -126,29 +126,40 @@ submodules:
             uplearn_url: https://yoobee.uplearn.education/mod/assign/view.php?id=73321
   - key: ccc603-fortinet
     code: "Fortinet"
-    title: "Fortinet FCF, FortiGate Operator and NSE 7 Public Cloud Security"
+    title: "Fortinet NSE 1, FortiGate Operator and NSE 7 Public Cloud Security"
     uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9700
     prerequisites:
       - forticloud-account
     weeks:
       - key: ccc603-w19
         week_number: 19
-        title: "Fortinet Certified Fundamentals (NSE 1–2)"
+        title: "NSE 1 Cybersecurity and Cloud Fundamentals, Modules 1–5"
         tasks:
-          - key: ccc603-w19-fcf-m1
-            title: "FCF M1: Introduction to the threat landscape"
+          - key: ccc603-w19-nse1-m1
+            title: "NSE 1 M1: Introduction to Cybersecurity"
             type: learning_path
-            external_url: https://training.fortinet.com/
+            external_url: https://training.fortinet.com/course/view.php?id=87876
             uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9700
-          - key: ccc603-w19-fcf-m2
-            title: "FCF M2: Getting started in cyber security"
+            note: "Lessons then the module quiz (80% to pass). Replaces the old FCF courses in the UPLearn post."
+          - key: ccc603-w19-nse1-m2
+            title: "NSE 1 M2: The Threat Landscape"
             type: learning_path
-            external_url: https://training.fortinet.com/
+            external_url: https://training.fortinet.com/course/view.php?id=87876
             uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9700
-          - key: ccc603-w19-fcf-m3
-            title: "FCF M3: Technical introduction to cyber security"
+          - key: ccc603-w19-nse1-m3
+            title: "NSE 1 M3: Social Engineering"
             type: learning_path
-            external_url: https://training.fortinet.com/
+            external_url: https://training.fortinet.com/course/view.php?id=87876
+            uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9700
+          - key: ccc603-w19-nse1-m4
+            title: "NSE 1 M4: Malware"
+            type: learning_path
+            external_url: https://training.fortinet.com/course/view.php?id=87876
+            uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9700
+          - key: ccc603-w19-nse1-m5
+            title: "NSE 1 M5: Cryptography and the Public Key Infrastructure"
+            type: learning_path
+            external_url: https://training.fortinet.com/course/view.php?id=87876
             uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9700
           - key: ccc603-w19-a5-t3
             title: "Complete Task 3 of Assessment 5 (Secure connectivity testing)"
@@ -158,8 +169,33 @@ submodules:
             uplearn_url: https://yoobee.uplearn.education/mod/assign/view.php?id=73321
       - key: ccc603-w20
         week_number: 20
-        title: "Assessment 5"
+        title: "NSE 1 Modules 6–10 and Assessment 5"
         tasks:
+          - key: ccc603-w20-nse1-m6
+            title: "NSE 1 M6: Secure Network"
+            type: learning_path
+            external_url: https://training.fortinet.com/course/view.php?id=87876
+            uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9700
+          - key: ccc603-w20-nse1-m7
+            title: "NSE 1 M7: Authentication and Access Control"
+            type: learning_path
+            external_url: https://training.fortinet.com/course/view.php?id=87876
+            uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9700
+          - key: ccc603-w20-nse1-m8
+            title: "NSE 1 M8: Endpoint Security"
+            type: learning_path
+            external_url: https://training.fortinet.com/course/view.php?id=87876
+            uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9700
+          - key: ccc603-w20-nse1-m9
+            title: "NSE 1 M9: Secure Data and Applications"
+            type: learning_path
+            external_url: https://training.fortinet.com/course/view.php?id=87876
+            uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9700
+          - key: ccc603-w20-nse1-m10
+            title: "NSE 1 M10: Cloud Security and Virtualization"
+            type: learning_path
+            external_url: https://training.fortinet.com/course/view.php?id=87876
+            uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9700
           - key: ccc603-w20-a5-t4
             title: "Complete Task 4 of Assessment 5 (Risk mitigation, best practices and report)"
             type: assessment_step
@@ -173,37 +209,57 @@ submodules:
             uplearn_url: https://yoobee.uplearn.education/mod/assign/view.php?id=73321
       - key: ccc603-w21
         week_number: 21
-        title: "FortiGate Operator (NSE 3) Modules 1–6"
+        title: "FortiGate Operator (NSE 3) Modules 1–10"
         tasks:
-          - key: ccc603-w21-fca-m1
-            title: "FortiGate M1: FortiGate overview"
+          - key: ccc603-w21-fgt-m1
+            title: "FortiGate M1: FortiGate Overview"
             type: learning_path
-            external_url: https://training.fortinet.com/
+            external_url: https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-operator
             uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9701
-          - key: ccc603-w21-fca-m2
-            title: "FortiGate M2: Configuring interfaces and routing"
+          - key: ccc603-w21-fgt-m2
+            title: "FortiGate M2: How to Access your FortiGate"
             type: learning_path
-            external_url: https://training.fortinet.com/
+            external_url: https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-operator
             uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9701
-          - key: ccc603-w21-fca-m3
-            title: "FortiGate M3: Firewall policies"
+          - key: ccc603-w21-fgt-m3
+            title: "FortiGate M3: Configuring System Settings and Basic Networking"
             type: learning_path
-            external_url: https://training.fortinet.com/
+            external_url: https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-operator
             uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9701
-          - key: ccc603-w21-fca-m4
-            title: "FortiGate M4: Authenticating network users"
+          - key: ccc603-w21-fgt-m4
+            title: "FortiGate M4: Firewall Policies"
             type: learning_path
-            external_url: https://training.fortinet.com/
+            external_url: https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-operator
             uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9701
-          - key: ccc603-w21-fca-m5
-            title: "FortiGate M5: Inspecting SSL traffic"
+          - key: ccc603-w21-fgt-m5
+            title: "FortiGate M5: Logging Events"
             type: learning_path
-            external_url: https://training.fortinet.com/
+            external_url: https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-operator
             uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9701
-          - key: ccc603-w21-fca-m6
-            title: "FortiGate M6: Blocking malware"
+          - key: ccc603-w21-fgt-m6
+            title: "FortiGate M6: Authenticating Network Users"
             type: learning_path
-            external_url: https://training.fortinet.com/
+            external_url: https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-operator
+            uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9701
+          - key: ccc603-w21-fgt-m7
+            title: "FortiGate M7: Inspect SSL Traffic"
+            type: learning_path
+            external_url: https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-operator
+            uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9701
+          - key: ccc603-w21-fgt-m8
+            title: "FortiGate M8: Blocking Malware"
+            type: learning_path
+            external_url: https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-operator
+            uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9701
+          - key: ccc603-w21-fgt-m9
+            title: "FortiGate M9: Control Web Access Using Web Filtering"
+            type: learning_path
+            external_url: https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-operator
+            uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9701
+          - key: ccc603-w21-fgt-m10
+            title: "FortiGate M10: Configuring the FortiGate Intrusion Prevention System"
+            type: learning_path
+            external_url: https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-operator
             uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9701
           - key: ccc603-w21-a6-start
             title: "Start Assessment 6: read the brief"
@@ -212,42 +268,57 @@ submodules:
             uplearn_url: https://yoobee.uplearn.education/mod/assign/view.php?id=73322
       - key: ccc603-w22
         week_number: 22
-        title: "FortiGate Operator (NSE 3) Modules 7–13"
+        title: "FortiGate Operator (NSE 3) Modules 11–20"
         tasks:
-          - key: ccc603-w22-fca-m7
-            title: "FortiGate M7: Controlling web access using web filtering"
+          - key: ccc603-w22-fgt-m11
+            title: "FortiGate M11: Controlling Application Access"
             type: learning_path
-            external_url: https://training.fortinet.com/
+            external_url: https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-operator
             uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9701
-          - key: ccc603-w22-fca-m8
-            title: "FortiGate M8: Configuring the FortiGate intrusion prevention system"
+          - key: ccc603-w22-fgt-m12
+            title: "FortiGate M12: Securing Remote Access with ZTNA"
             type: learning_path
-            external_url: https://training.fortinet.com/
+            external_url: https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-operator
             uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9701
-          - key: ccc603-w22-fca-m9
-            title: "FortiGate M9: Controlling application access"
+          - key: ccc603-w22-fgt-m13
+            title: "FortiGate M13: Creating IPsec Virtual Private Networks"
             type: learning_path
-            external_url: https://training.fortinet.com/
+            external_url: https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-operator
             uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9701
-          - key: ccc603-w22-fca-m10
-            title: "FortiGate M10: Creating IPsec VPNs"
+          - key: ccc603-w22-fgt-m14
+            title: "FortiGate M14: FortiGate System Maintenance and Monitoring"
             type: learning_path
-            external_url: https://training.fortinet.com/
+            external_url: https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-operator
             uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9701
-          - key: ccc603-w22-fca-m11
-            title: "FortiGate M11: Configuring FortiGate SSL VPN"
+          - key: ccc603-w22-fgt-m15
+            title: "FortiGate M15: Configuring the Fortinet Security Fabric"
             type: learning_path
-            external_url: https://training.fortinet.com/
+            external_url: https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-operator
             uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9701
-          - key: ccc603-w22-fca-m12
-            title: "FortiGate M12: System maintenance and monitoring"
+          - key: ccc603-w22-fgt-m16
+            title: "FortiGate M16: FortiGate High Availability (HA)"
             type: learning_path
-            external_url: https://training.fortinet.com/
+            external_url: https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-operator
             uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9701
-          - key: ccc603-w22-fca-m13
-            title: "FortiGate M13: Configuring the Fortinet Security Fabric"
+          - key: ccc603-w22-fgt-m17
+            title: "FortiGate M17: Configuring FortiLink"
             type: learning_path
-            external_url: https://training.fortinet.com/
+            external_url: https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-operator
+            uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9701
+          - key: ccc603-w22-fgt-m18
+            title: "FortiGate M18: Securing Public and Private Clouds"
+            type: learning_path
+            external_url: https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-operator
+            uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9701
+          - key: ccc603-w22-fgt-m19
+            title: "FortiGate M19: FortiCare"
+            type: learning_path
+            external_url: https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-operator
+            uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9701
+          - key: ccc603-w22-fgt-m20
+            title: "FortiGate M20: FortiCloud"
+            type: learning_path
+            external_url: https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-operator
             uplearn_url: https://yoobee.uplearn.education/course/section.php?id=9701
           - key: ccc603-w22-a6-t1
             title: "Complete Task 1 of Assessment 6"
